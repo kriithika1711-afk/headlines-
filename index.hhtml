@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daily News</title>
+</head>
+<body style="font-family: sans-serif; max-width: 600px; margin: auto; padding: 20px;">
+
+  <h1 style="text-align: center;">Daily News Headlines</h1>
+  <p style="text-align: center; color: gray;">Sunday, July 26, 2026</p>
+
+  <ol>
+    <li>
+      <h3>Van rams into Berlin Pride festival</h3>
+      <p>1 person killed and 16 injured. Police are hunting for the suspect.</p>
+    </li>
+    <li>
+      <h3>Wildfires force mass evacuations in Europe</h3>
+      <p>More than 250,000 people evacuated in France and Spain due to raging wildfires.</p>
+    </li>
+    <li>
+      <h3>India’s education minister resigns</h3>
+      <p>Youth protests end after the education minister steps down over exam paper leaks.</p>
+    </li>
+    <li>
+      <h3>Houthis fire missiles at Saudi Arabia</h3>
+      <p>Attack comes amid ongoing tensions involving Iran and the Strait of Hormuz.</p>
+    </li>
+    <li>
+      <h3>Russian strike near Kyiv kills 10</h3>
+      <p>Missiles hit a drone exhibition attended by defence industry members.</p>
+    </li>
+  </ol>
+
+</body>
+</html>
